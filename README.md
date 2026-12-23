@@ -193,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0006-zigzag-conversion](https://github.com/ritikdixit2004/Leetcode-solutions/tree/main/0006-zigzag-conversion/) | Medium |
 | [0067-add-binary](https://github.com/ritikdixit2004/Leetcode-solutions/tree/main/0067-add-binary/) | Easy |
 | [0072-edit-distance](https://github.com/ritikdixit2004/Leetcode-solutions/tree/main/0072-edit-distance/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/ritikdixit2004/Leetcode-solutions/tree/main/0093-restore-ip-addresses/) | Medium |
